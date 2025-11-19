@@ -48,7 +48,7 @@
             android:inputType="text" />
 
         <EditText
-            android:id="@+id/editTextNumber"
+            android:id="@+id/input_edad"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:ems="10"
@@ -70,6 +70,7 @@
             android:textSize="20sp" />
 
         <ListView
+            android:id="@+id/listado_datos"
             android:layout_width="match_parent"
             android:layout_height="match_parent" />
     </LinearLayout>
